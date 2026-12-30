@@ -1,0 +1,11 @@
+.git
+.sonar
+.scannerwork
+Dockerfile
+.dockerignore
+README.md
+ABOUT THIS TEMPLATE.txt
+aws
+cicd
+github
+kubernetes
