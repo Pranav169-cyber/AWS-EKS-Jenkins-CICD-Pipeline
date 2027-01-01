@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:stable-alpine
+FROM nginx/nginx-unprivileged:stable-alpine
 USER root
 RUN apk upgrade --no-cache
 COPY index.html project-detail.html /usr/share/nginx/html/
